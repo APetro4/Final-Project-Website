@@ -247,3 +247,62 @@ tr:nth-child(even) {
         margin-top: 15px;
     }
 }
+
+section ul {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 20px;
+}
+
+section li p {
+    margin-top: 8px;
+}
+
+/* External Links */
+
+.external-links {
+    background-color: #F3EFE5;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.external-links li {
+    margin-bottom: 20px;
+}
+
+.external-links a {
+    color: #526B49;
+    font-weight: bold;
+}
+
+.external-links a:hover {
+    color: #3D382F;
+}
+
+.external-links p {
+    margin-top: 5px;
+}
+
+/* Smaller About Us Images */
+
+.about-hero img {
+    width: 40%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.about-row img,
+.about-community img {
+    width: 40%;
+    height: 220px;
+    object-fit: cover;
+}
+
+#formMessage {
+    text-align: center;
+    font-weight: bold;
+    color: #526B49;
+    margin-top: 20px;
+}
